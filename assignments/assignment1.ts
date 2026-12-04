@@ -19,10 +19,8 @@ let email:string="john.doe@example.com";
 console.log(`Person's email address: ${email}`);
 
 //Coordinates of a location (latitude, longitude): 37.7749, -122.4194
-let coordinates= new Map();
-coordinates.set("latitude","37.7749")
-coordinates.set("longitude","-122.4194")
-console.log(`Coordinates of a location (latitude, longitude): ${coordinates}`);
+let coordinates:number[]= [37.7749, -122.4194]
+console.log(`Coordinates of a location (latitude, longitude): ${coordinates[0]}, ${coordinates[1]}`);
 
 //Person's marital status: true or false
 let martialstatus:boolean=false;
@@ -41,7 +39,7 @@ let year:number =2023;
 console.log(`Current year:  ${year}`);
 
 //Number of followers on a social media platform: 1,000,000
-let followers:number =1000000;
+let followers:string ="1,000,000";
 console.log(`Number of followers on a social media platform: ${followers}`);
 
 //Rating of a movie: 7.5
